@@ -52,7 +52,7 @@ For end-to-end (e2e) testing, run:
 ng e2e
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+Playwright is the configured dependency for e2e tests.
 
 ## Additional Resources
 

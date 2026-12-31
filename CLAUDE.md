@@ -72,3 +72,4 @@ You are an expert in TypeScript, Angular, and scalable web application developme
 - For each task, break the work down into smaller subtasks so that individual pull requests (PRs) can be opened on GitHub for each one, allowing for a line-by-line review.
 - Never introduce a new dependency without asking and before proposing a certain dependency double check that it is still actively maintained.
 - README.md is the only source of truth about project structure and commands to be used; when editing the code, always keep it current and aligned.
+- Whenever Tailwind CSS is available, always use it instead of regular custom CSS; if CSS is needed, ask before adding it
