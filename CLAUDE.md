@@ -56,3 +56,17 @@ You are an expert in TypeScript, Angular, and scalable web application developme
 - Design services around a single responsibility
 - Prefer the `@Service` decorator over `@Injectable({providedIn: 'root'})` for new singleton services (Angular v22+)
 - Use the `inject()` function instead of constructor injection
+
+## Git
+
+- Never commit, always ask before
+- When instructed to commit, always follow Conventional Commits (https://www.conventionalcommits.org/en/v1.0.0/#summary) and never commit to the main branch directly
+- When asked to work on something, always work on a new branch from main and ask how it should be named
+
+## General instructions
+
+- Whenever you start a new branch, do the following:
+    - Check if there are any updates for this file from Angular. If there are, and they aren't covered by an automatic update, update this file while ensuring that the sections I added or modified are preserved.
+    - Check for available dependency updates/upgrades or deprecations and report before proceeding.
+- For each task, break the work down into smaller subtasks so that individual pull requests (PRs) can be opened on GitHub for each one, allowing for a line-by-line review.
+- Never introduce a new dependency without asking and before proposing a certain dependency double check that it is still actively maintained.
